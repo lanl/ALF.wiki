@@ -1,7 +1,11 @@
 **Structure:**
+
 Compressed_data/
+
 	Each Stoichiometry has its own entry, with an outer batching axis
+
 	Al28
+
 		‘species’, ’cell’, ’coordinates’, ’energy’, ‘test,’ other metadata ect. 
 
 	Al128
